@@ -1,0 +1,16 @@
+{
+  "name": "Mesh Counter",
+  "version": "0.1",
+  "author": "Meshtastic",
+  "entry": {
+    "handler": "handler.be",
+    "bui": "bui.be",
+    "mui": "mui.be"
+  },
+  "permissions": [
+    "mesh-receive:text",
+    "mesh-receive:position",
+    "mesh-receive:telemetry",
+    "mesh-receive:nodeinfo"
+  ]
+}
